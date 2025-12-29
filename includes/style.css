@@ -1,0 +1,35 @@
+/* Global style fixes for consistent alignment and spacing */
+body {
+    text-align: left; /* Default text alignment */
+}
+
+.container, .container-fluid {
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    text-align: left;
+}
+
+.text-start {
+    text-align: left !important;
+}
+
+.text-center {
+    text-align: center !important;
+}
+
+.text-end {
+    text-align: right !important;
+}
+
+/* Fix form controls alignment consistency */
+.form-control, .form-select {
+    text-align: left;
+}
+
+/* Uniform button alignment */
+.btn {
+    text-align: center;
+}
